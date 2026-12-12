@@ -1,0 +1,11 @@
+{
+  "name": "pig-auto-session-name",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Name PiG sessions from the first user message.",
+  "pi": {
+    "extensions": [
+      "extensions/auto-session-name"
+    ]
+  }
+}
