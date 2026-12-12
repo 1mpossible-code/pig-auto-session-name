@@ -2,7 +2,7 @@
 
 Name PiG sessions from the first user message.
 
-Sets a name after the first agent turn if the session does not already have one.
+**What it changes:** It takes care of naming new sessions that would otherwise stay unnamed. It sets a name after the first agent turn and leaves existing or manually chosen names alone.
 
 ## Install
 
@@ -11,6 +11,8 @@ Requires PiG and Go 1.26 or newer. If you already load a local copy of `auto-ses
 ```sh
 pig install git:https://github.com/1mpossible-code/pig-auto-session-name.git
 ```
+
+Restart PiG and try a new, unnamed session. No configuration is required. To remove it, run the same command with `pig remove` instead of `pig install`.
 
 ## Check a checkout
 
